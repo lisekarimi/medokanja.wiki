@@ -6,11 +6,11 @@ The project dynamically uses the **filepath parameter** to locate data files acr
 
 The filepath parameter is configured in Power Query to dynamically adjust the folder path. Users only need to update the filepath value to point to their local directory (e.g., `C:\Users\YourName\Documents\`), and all queries will automatically adapt to locate the data files.
 
-![](../static/images/filepath.png)
+![](https://github.com/lisekarimi/medokanja/blob/main/static/images/filepath.png?raw=true)
 
 Here is an example of the Inpatient Source configuration using the dynamic filepath parameter.
 
-![](../static/images/inpatients_source.png)
+![](https://github.com/lisekarimi/medokanja/blob/main/static/images/inpatients_source.png?raw=true)
 
 ## ⚙️ Data Consolidation
 
@@ -35,9 +35,9 @@ The dataset analysis indicates that the data is not normally distributed, as the
 - Dermatology: Average = 99, Median = 35
 - Accident & Emergency: Average = 111, Median = 69.5
 
-![](../static/images/av_median_specialty.png)
+![](https://github.com/lisekarimi/medokanja/blob/main/static/images/av_median_specialty.png?raw=true)
 
-![](../static/images/distrib_value.png)
+![](https://github.com/lisekarimi/medokanja/blob/main/static/images/distrib_value.png?raw=true)
 
 *This distribution is not normal; it's right skewed with most values concentrated in the lower range.*
 
@@ -59,7 +59,7 @@ Including both average and median in the dashboard provides stakeholders with a 
 
 We notice duplicated data in Time_Bands column (All_Data table) and this can cause issues in analysis and visualizations.
 
-![](../static/images/duplicate_data.png)
+![](https://github.com/lisekarimi/medokanja/blob/main/static/images/duplicate_data.png?raw=true)
 
 We notice the same in Age_Profile column.
 
@@ -67,6 +67,6 @@ The solution is to standardize these values using transformations like **Replace
 
 ### ❓ Missing Values
 
-![](../static/images/missing_values.png)
+![](https://github.com/lisekarimi/medokanja/blob/main/static/images/missing_values.png?raw=true)
 
 Missing data in Time_Bands and Age_Profile appears as blank values, which can disrupt analysis. The solution is to replace blank values with a placeholder like "No Input" to maintain consistency and ensure the data is usable in visualizations.
