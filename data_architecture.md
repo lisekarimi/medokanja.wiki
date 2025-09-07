@@ -25,9 +25,9 @@ The project leverages three main data sources:
 
 - **Specialty Mapping Data**: A single CSV file named Mapping_Specialty.csv that maps specialties to broader specialty groups, enabling the creation of categories (buckets) for improved visualization and analysis.
 
-![](../static/images/out_in_data.png)
+![](https://github.com/lisekarimi/medokanja/blob/main/static/images/out_in_data.png?raw=true)
 
-![](../static/images/specialty_data.png)
+![](https://github.com/lisekarimi/medokanja/blob/main/static/images/specialty_data.png?raw=true)
 
 ## 📋 Data Dictionary
 
