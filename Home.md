@@ -25,8 +25,8 @@ The project utilizes publicly available healthcare data focused on patient waiti
 
 ## 📖 Documentation Structure
 
-- [**📊 Data Architecture**](02_data_architecture.md) - Data sources, dictionary, and relationships
-- [**⚙️ Data Processing**](03_data_processing.md) - Loading, consolidation, and analysis procedures
-- [**🎨 Dashboard Design**](04_dashboard_design.md) - Design blueprint and page layouts
-- [**📐 DAX Formulas**](05_dax_formulas.md) - All measures and calculations
-- [**📈 Insights & Analysis**](06_insights_analysis.md) - Testing, global analysis, and key findings
+- [**📊 Data Architecture**](data_architecture) - Data sources, dictionary, and relationships
+- [**⚙️ Data Processing**](data_processing) - Loading, consolidation, and analysis procedures
+- [**🎨 Dashboard Design**](dashboard_design) - Design blueprint and page layouts
+- [**📐 DAX Formulas**](dax_formulas) - All measures and calculations
+- [**📈 Insights & Analysis**](insights_analysis) - Testing, global analysis, and key findings
